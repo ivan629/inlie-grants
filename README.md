@@ -84,8 +84,9 @@ To-dos:
       scales where fact-checking doesn't
 - [ ] **Technical summary** — three-pass analysis engine, verbatim grounding
       (anti-hallucination), privacy architecture (key never leaves the device)
-- [ ] **Evidence** — measured eval baseline: 97.6% precision / 100% recall with the
-      verify pass (2026-07)
+- [ ] **Evidence** — measured eval baseline: 100% precision / 100% recall /
+      96.7% tactic precision on a 72-window adversarial gold set, 3 runs, with the
+      shipping verify pass (2026-07-12); enforced as a one-way merge ratchet
 - [ ] **Roadmap + budget** — what €30–50k buys: eval expansion, more platforms,
       languages, accessibility, independent security audit
 - [ ] **Demo** — 2-minute screencast on a real debate video
